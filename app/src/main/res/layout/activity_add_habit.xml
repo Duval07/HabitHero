@@ -13,7 +13,7 @@
             android:id="@+id/titleInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Titre de l’habitude" />
+            android:hint="Name der Gewohnheit" />
 
         <EditText
             android:id="@+id/descriptionInput"
@@ -30,20 +30,20 @@
             android:id="@+id/frequencyInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Fréquence (ex: 3 fois/semaine)" />
+            android:hint="Frequenz (z.B: 3 mal/Woche)" />
 
         <TextView
             android:id="@+id/dateTimeText"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pas encore sélectionnée"
+            android:text="Noch nicht ausgewählt"
             android:paddingTop="8dp" />
 
         <Button
             android:id="@+id/selectDateTimeButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Choisir Date - Heure" />
+            android:text="Datum und Uhzeit auswählen" />
 
         <RadioGroup
             android:id="@+id/difficultyGroup"
@@ -56,26 +56,26 @@
                 android:id="@+id/easy"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Facile" />
+                android:text="Einfach" />
 
             <RadioButton
                 android:id="@+id/medium"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Moyen" />
+                android:text="Mittel" />
 
             <RadioButton
                 android:id="@+id/hard"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Difficile" />
+                android:text="Schwer" />
         </RadioGroup>
 
         <Button
             android:id="@+id/saveButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Enregistrer l’habitude"
+            android:text="Gewohnheit speichern"
             android:layout_marginTop="16dp" />
 
     </LinearLayout>
