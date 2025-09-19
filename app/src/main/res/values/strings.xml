@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Habit Hero</string>
+
+    <string-array name="categories_array">
+        <item>Santé</item>
+        <item>Travail</item>
+        <item>Sport</item>
+        <item>Lecture</item>
+    </string-array>
+</resources>
